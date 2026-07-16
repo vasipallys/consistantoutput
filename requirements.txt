@@ -1,0 +1,26 @@
+# Core orchestration
+langgraph>=0.2.60
+langchain>=0.3.14
+langchain-core>=0.3.29
+langgraph-checkpoint-sqlite>=2.0.1
+
+# LLM providers
+langchain-openai>=0.2.14        # OpenAI + KIMI (Moonshot) + GLM (Zhipu) + LM Studio local (OpenAI-compatible)
+langchain-groq>=0.2.3           # Groq
+langchain-google-genai>=2.0.8   # Gemini
+langchain-anthropic>=0.3.3      # Claude
+
+# Observability: OpenTelemetry + Arize Phoenix
+arize-phoenix-otel>=0.6.1
+openinference-instrumentation-langchain>=0.1.29
+opentelemetry-sdk>=1.29.0
+opentelemetry-exporter-otlp>=1.29.0
+
+# Sandboxed test execution (run_tests node) and the offline test suite
+pytest>=8.0.0
+pytest-timeout>=2.3.1
+
+# Utilities
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+rich>=13.9.0
